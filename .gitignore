@@ -1,0 +1,56 @@
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+.envrc
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+/secrets/
+**/secrets/
+**/.local-*.xml
+
+# Dependencies and build output
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+coverage/
+.coverage*
+htmlcov/
+
+# Logs, data, backups and uploads
+.local-pg/
+.local-run/
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.sql
+dumps/
+backups/
+uploads/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
